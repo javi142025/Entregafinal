@@ -1,0 +1,9 @@
+# C = create = crear
+# R = read = leer
+# U = update = modificar
+# D = delete = eliminar
+
+basica = conexion a b. de datos,realizar las 4 operaciones basicas(CRUD)
+intermedio = conexion a b. de datos,realizar las 4 operaciones basicas(CRUD),separar en modulos,utilizar algun modulo externo
+maximo = conexion a b. de datos,realizar las 4 operaciones basicas(CRUD),separar en modulos,utilizar algun modulo externo,separar el proyecto en paquetes
+
